@@ -5,6 +5,7 @@ I clean, organize and check data, and I'm building toward a career in IT support
 ## What I do now
 - **Data cleanup:** removing duplicates, fixing formatting and checking records in Excel, Google Sheets and CSV files
 - **Spreadsheet products:** I built and run TradeSheets Treasures, an Etsy shop of spreadsheet templates for small businesses
+- **Team game development:** collaborator on a private multiplayer game project in Unreal Engine 5.8, using GitHub branches, pull requests and a shared task board
 - **IT troubleshooting:** I repair and maintain my own Windows PC (DISM, SFC, repair installs, WSL setup)
 
 ## What I'm learning
